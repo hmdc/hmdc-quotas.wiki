@@ -21,7 +21,7 @@ Example: `quotas.group_lookup("admin", "projects", "nc-hmdc-svm01-mgmt")`
 
 ### Modify quotas directly
 
-Example: `quotas.modify("add", "admin", "projects", "nc-hmdc-svm01-mgmt", ["50G", 655365])`
+Example: `quotas.modify("add", "admin", "projects", "nc-hmdc-svm01-mgmt", ["50G", 655362])`
 
 ### Find quota with group name and volume
 
