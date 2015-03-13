@@ -1,11 +1,10 @@
 # HMDCQuotas functions
 
-`from hmdcquotas import HMDCQuotas`
-`quotas = HMDCQuotas()`
+    from hmdcquotas import HMDCQuotas
+    quotas = HMDCQuotas()
 
 * Convert quota unit to KB
-
-`quotas.convert_to_kb(disk_limit)`
+    quotas.convert_to_kb(disk_limit)
 e.g. `quotas.convert_to_kb("50G")`
 
 * Modify a quota
