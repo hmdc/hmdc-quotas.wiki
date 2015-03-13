@@ -4,14 +4,15 @@
     quotas = HMDCQuotas()
 
 **Convert quota unit to KB**
-`quotas.convert_to_kb("50G")`
 
-**Modify a quota**
+Example: `quotas.convert_to_kb("50G")`
 
-`quotas.modify(action, group, volume, vserver, disk_limit, file_limit)`
-available actions = {add, delete, modify, search}
-group = group name
-volume = NetApp volume name
-vserver = NetApp vserver name
-disk_limit = disk space quota (e.g. "50G"), optional
-file_limit = int value, optional
+**Find a vserver by volume**
+
+Example: `get_vserver("projects_ci3")`
+
+**Modify quotas directly**
+
+Example: `quotas.modify("add", "admin", "projects", "nc-hmdc-svm01-mgmt", "50G", 655362)`
+
+Note: disk_limit and file_limit are optional
