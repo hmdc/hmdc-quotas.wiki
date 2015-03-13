@@ -23,7 +23,7 @@ Example: `quotas.group_lookup("admin", "projects", "nc-hmdc-svm01-mgmt")`
 
 Example: `quotas.modify("add", "admin", "projects", "nc-hmdc-svm01-mgmt", ["50G", 655362])`
 
-### Find group quota with group name and optional volume name
+### Find quota with group name and volume
 
 Example: `quotas.search_vservers("admin", ["projects"])`
 
