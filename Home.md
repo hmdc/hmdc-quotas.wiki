@@ -4,7 +4,7 @@
     quotas = HMDCQuotas()
 
 **Convert quota unit to KB**
-    quotas.convert_to_kb(disk_limit)
+
 e.g. `quotas.convert_to_kb("50G")`
 
 **Modify a quota**
